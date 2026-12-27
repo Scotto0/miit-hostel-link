@@ -1,0 +1,18 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "publicDemo": {
+      ".read": "auth != null && auth.provider === 'anonymous'",
+      "state": {
+        ".write": "auth != null && auth.provider === 'anonymous'"
+      },
+      "driver": {
+        ".write": "auth != null && auth.provider === 'anonymous'"
+      },
+      "passenger": {
+        ".write": "auth != null && auth.provider === 'anonymous'"
+      }
+    }
+  }
+}
